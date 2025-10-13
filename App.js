@@ -18,27 +18,39 @@ const onPress = () => {
 const App = () => {
   const [btnColor, setBtnColor] = useState(true);
 
-  // implementation for keyeventlistener with action down and action up (pressed and released)
+  // Event KeyCode untuk pistol grip PDA
+  const TriggerPistolGrip = 523;
+  // Event KeyCode ini bisa di custom sesuai kebutuhan
+  // Example: VolumeDown 24, VolumeDown 25. sesuikan saja.
+
+  // implementasi NativeModule pada proyek aplikasi.
   useEffect(() => {
+    // saat tombol ditekan
     KeyEventListener.addListener('ACTION_DOWN', event => {
       console.log('Key Down', event.keyCode);
-      if (event.keyCode === 24) {
+      // lakukan pengecekan apakah pistol grip kode sudah sesuai
+      // jika sesuai akan mengeksekusi fungsi didalamnya
+      if (event.keyCode === TriggerPistolGrip) {
         setBtnColor(false);
         console.log(btnColor);
-        console.log('volume up press..');
+        console.log('Trigger press..');
       }
     });
 
+    // saat tombol dilepas
     KeyEventListener.addListener('ACTION_UP', event => {
       setBtnColor(true);
       console.log('Key Up', event.keyCode);
-      if (event.keyCode === 24) {
+      // lakukan pengecekan apakah pistol grip kode sudah sesuai
+      // jika sesuai akan mengeksekusi fungsi didalamnya
+      if (event.keyCode === TriggerPistolGrip) {
         setBtnColor(true);
         console.log(btnColor);
-        console.log('volume up release..');
+        console.log('Trigger release..');
       }
     });
 
+    // perintah membersihkan setelah fungsi digunakan.
     return () => {
       KeyEventListener.removeListener('ACTION_DOWN');
       KeyEventListener.removeListener('ACTION_UP');

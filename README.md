@@ -1,97 +1,22 @@
-This is a new [**React Native**](https://reactnative.dev) project, bootstrapped using [`@react-native-community/cli`](https://github.com/react-native-community/cli).
+#### Cara memakai Module Key Event pada React Native
 
-# Getting Started
+File yaitu didalam Folder Keyevent/KeyEventModule.kt dan CustomModule.kt
+<img width="293" height="294" alt="image" src="https://github.com/user-attachments/assets/7f73bf9a-ec67-43ed-9798-2df3e7e145b6" />
 
-> **Note**: Make sure you have completed the [Set Up Your Environment](https://reactnative.dev/docs/set-up-your-environment) guide before proceeding.
+lalu MainActivity.kt ditambah kode dibawah ini :
+<img width="607" height="306" alt="image" src="https://github.com/user-attachments/assets/f944c672-1c87-4c1d-8fd6-9dfc755d9b6e" />
 
-## Step 1: Start Metro
+Pada MainApplication.kt daftarkan CustomModule seperti dibawah ini :
+<img width="836" height="187" alt="image" src="https://github.com/user-attachments/assets/262a489a-4a25-4670-b478-ca6a54f11bb0" />
 
-First, you will need to run **Metro**, the JavaScript build tool for React Native.
+Copykan Folder NativeModules kedalam project root kalian.
+<img width="295" height="55" alt="image" src="https://github.com/user-attachments/assets/1ebbcd78-80e4-457f-b775-41a387cd84b2" />
 
-To start the Metro dev server, run the following command from the root of your React Native project:
+Lanjut lakukan implementasi pada projek kalian, pada contoh ini dilakukan di App.js,
+menggunakan useEffect
+<img width="443" height="518" alt="image" src="https://github.com/user-attachments/assets/6ff0ac82-f498-4a5a-816a-17091b0e9c88" />
 
-```sh
-# Using npm
-npm start
+Kalian bisa melakukan custom pada module ini, mungkin jika ada yang kurang request saja.
 
-# OR using Yarn
-yarn start
-```
+Versi React Native v0.81
 
-## Step 2: Build and run your app
-
-With Metro running, open a new terminal window/pane from the root of your React Native project, and use one of the following commands to build and run your Android or iOS app:
-
-### Android
-
-```sh
-# Using npm
-npm run android
-
-# OR using Yarn
-yarn android
-```
-
-### iOS
-
-For iOS, remember to install CocoaPods dependencies (this only needs to be run on first clone or after updating native deps).
-
-The first time you create a new project, run the Ruby bundler to install CocoaPods itself:
-
-```sh
-bundle install
-```
-
-Then, and every time you update your native dependencies, run:
-
-```sh
-bundle exec pod install
-```
-
-For more information, please visit [CocoaPods Getting Started guide](https://guides.cocoapods.org/using/getting-started.html).
-
-```sh
-# Using npm
-npm run ios
-
-# OR using Yarn
-yarn ios
-```
-
-If everything is set up correctly, you should see your new app running in the Android Emulator, iOS Simulator, or your connected device.
-
-This is one way to run your app — you can also build it directly from Android Studio or Xcode.
-
-## Step 3: Modify your app
-
-Now that you have successfully run the app, let's make changes!
-
-Open `App.tsx` in your text editor of choice and make some changes. When you save, your app will automatically update and reflect these changes — this is powered by [Fast Refresh](https://reactnative.dev/docs/fast-refresh).
-
-When you want to forcefully reload, for example to reset the state of your app, you can perform a full reload:
-
-- **Android**: Press the <kbd>R</kbd> key twice or select **"Reload"** from the **Dev Menu**, accessed via <kbd>Ctrl</kbd> + <kbd>M</kbd> (Windows/Linux) or <kbd>Cmd ⌘</kbd> + <kbd>M</kbd> (macOS).
-- **iOS**: Press <kbd>R</kbd> in iOS Simulator.
-
-## Congratulations! :tada:
-
-You've successfully run and modified your React Native App. :partying_face:
-
-### Now what?
-
-- If you want to add this new React Native code to an existing application, check out the [Integration guide](https://reactnative.dev/docs/integration-with-existing-apps).
-- If you're curious to learn more about React Native, check out the [docs](https://reactnative.dev/docs/getting-started).
-
-# Troubleshooting
-
-If you're having issues getting the above steps to work, see the [Troubleshooting](https://reactnative.dev/docs/troubleshooting) page.
-
-# Learn More
-
-To learn more about React Native, take a look at the following resources:
-
-- [React Native Website](https://reactnative.dev) - learn more about React Native.
-- [Getting Started](https://reactnative.dev/docs/environment-setup) - an **overview** of React Native and how setup your environment.
-- [Learn the Basics](https://reactnative.dev/docs/getting-started) - a **guided tour** of the React Native **basics**.
-- [Blog](https://reactnative.dev/blog) - read the latest official React Native **Blog** posts.
-- [`@facebook/react-native`](https://github.com/facebook/react-native) - the Open Source; GitHub **repository** for React Native.
