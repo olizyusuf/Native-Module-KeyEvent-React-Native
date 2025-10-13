@@ -23,5 +23,11 @@ menggunakan useEffect
 
 Kalian bisa melakukan custom pada module ini, mungkin jika ada yang kurang request saja.
 
-Versi React Native v0.81
+untuk mengecek tombol apa saja yang sedang dipakai bisa menggunakan logcat pada adb.
 
+```
+adb logcat | grep -E "keycode|Input|Key"
+```
+
+- Versi React Native v0.81
+- Openjdk 21.0.8 2025-07-15 LTS

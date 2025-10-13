@@ -19,9 +19,11 @@ const App = () => {
   const [btnColor, setBtnColor] = useState(true);
 
   // Event KeyCode untuk pistol grip PDA
+  // KeyCode Pistol Grip PDA Android = 523
+  // Beda merek mungkin akan berbeda kode
   const TriggerPistolGrip = 523;
-  // Event KeyCode ini bisa di custom sesuai kebutuhan
-  // Example: VolumeDown 24, VolumeDown 25. sesuikan saja.
+  // Example: VolumeDown 24, VolumeDown 25.
+  // Read more : https://developer.android.com/reference/android/view/KeyEvent
 
   // implementasi NativeModule pada proyek aplikasi.
   useEffect(() => {
